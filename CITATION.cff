@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its findings, please cite it as below."
+title: "vrrforge: diagnose why Windows reports 'VRR not supported' from EDID, DPCD and the Intel graphics driver"
+type: software
+authors:
+  - family-names: Magliocchetti
+    given-names: Giovanni
+    alias: magliocchetti
+    website: "https://github.com/magliocchetti"
+repository-code: "https://github.com/magliocchetti/vrrforge"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+version: 0.1.0
+keywords:
+  - variable refresh rate
+  - Adaptive-Sync
+  - FreeSync
+  - EDID
+  - DisplayPort DPCD
+  - HDR
+  - Intel graphics
+  - Windows
+abstract: >-
+  A zero-dependency Windows tool that reads the facts a graphics driver uses to
+  decide on variable refresh rate, HDR and bit depth - the monitor's EDID, the
+  DisplayPort DPCD registers of every hub or adapter in the path, and the Intel
+  driver's own view through the Intel Graphics Control Library - and turns them
+  into a per-display verdict with the reason and the fix. It also includes an
+  EDID parser and patcher cross-checked against edid-decode, reversible registry
+  EDID overrides, and Intel frame-delivery and display power-saving controls.

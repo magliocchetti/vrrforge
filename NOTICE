@@ -1,0 +1,16 @@
+vrrforge
+Copyright 2026 Giovanni Magliocchetti (https://github.com/magliocchetti)
+
+This product includes software developed by Giovanni Magliocchetti as part of
+the vrrforge project (https://github.com/magliocchetti/vrrforge).
+
+The source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation (docs/, README.md and the other Markdown files) is licensed under
+the Creative Commons Attribution 4.0 International licence
+(https://creativecommons.org/licenses/by/4.0/), except where noted. The test
+fixtures in tests/fixtures/ are part of the source code (Apache-2.0).
+
+Third-party interfaces and their licences are listed in THIRD_PARTY_NOTICES.md.
+Intel, Arc, ASUS, AMD, FreeSync, Lenovo, Microsoft, Windows, HDMI and DisplayPort
+are trademarks of their respective owners; this project is not affiliated with
+or endorsed by them.
